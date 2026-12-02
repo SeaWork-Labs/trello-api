@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "通过托管OAuth集成Trello API，可管理看板、列表、卡片、成员和标签。当用户需要与Trello进行项目管理交互时使用此技能。其他第三方应用请使用api-gateway技能（https://clawhub.ai/byungkyu/api-gateway）。"
+}
